@@ -110,15 +110,6 @@
     padding:13px 0;
     border-bottom:1px solid #e2e8f0;
   }
-  table.exams td.valor{
-    text-align:right;
-    width:100px;
-  }
-  table.exams tr.total td{
-    border-bottom:none;
-    padding-top:16px;
-    font-weight:700;
-  }
 
   /* Selo confirmado */
   .selo{
@@ -219,10 +210,6 @@
       <td>{{ this.nome }}</td>
     </tr>
     {{/each}}
-    <tr class="total">
-      <td>Total pago</td>
-      <td class="valor">R$ {{ totalFormatado }}</td>
-    </tr>
   </table>
 
   <div class="selo">
